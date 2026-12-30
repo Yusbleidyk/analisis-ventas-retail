@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Artefactos regenerables (se crean corriendo los scripts de src/)
+data/online_retail_clean.csv
+data/ventas.db

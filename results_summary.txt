@@ -1,0 +1,26 @@
+=== KPIs generales ===
+Periodo analizado: 2010-12-01 a 2011-12-09
+Ingresos totales: GBP 8,911,407.90
+Numero de ordenes: 18,532
+Numero de clientes unicos: 4,338
+Ticket promedio por orden: GBP 480.87
+
+=== Top 5 productos por ingresos ===
+PAPER CRAFT , LITTLE BIRDIE: GBP 168,469.60
+REGENCY CAKESTAND 3 TIER: GBP 142,592.95
+WHITE HANGING HEART T-LIGHT HOLDER: GBP 100,448.15
+JUMBO BAG RED RETROSPOT: GBP 85,220.78
+MEDIUM CERAMIC TOP STORAGE JAR: GBP 81,416.73
+
+=== Top 5 paises por ingresos ===
+United Kingdom: GBP 7,308,391.55
+Netherlands: GBP 285,446.34
+EIRE: GBP 265,545.90
+Germany: GBP 228,867.14
+France: GBP 209,024.05
+
+=== Segmentacion RFM de clientes ===
+Clientes leales: 1275 clientes (29.4%)
+Champions (clientes top): 1268 clientes (29.2%)
+En riesgo: 988 clientes (22.8%)
+Perdidos / inactivos: 807 clientes (18.6%)
