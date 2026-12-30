@@ -113,7 +113,7 @@ De 4,338 clientes, **2,845 (65.6%) volvieron a comprar** mas de una vez.
 1,493 clientes (34.4%) solo compraron una vez — una oportunidad concreta de
 seguimiento post-primera-compra.
 
-## Recomendaciones de negocio (lo que le serviria a la empresa)
+## Recomendaciones de negocio
 
 1. **Campana de reactivacion dirigida**: usar el listado de clientes en
    segmento "En riesgo" (988 clientes) del reporte RFM para una campana de
@@ -137,7 +137,7 @@ seguimiento post-primera-compra.
 - **Excel**: reporte ejecutivo multi-hoja generado con openpyxl
 - **Dashboard**: Streamlit (filtros por pais y fecha, KPIs en vivo)
 
-## Limitaciones (honestidad primero)
+## Limitaciones
 
 - El dataset cubre un (1) ano de una sola tienda; las conclusiones no se
   pueden generalizar a otros negocios o periodos.
